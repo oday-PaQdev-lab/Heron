@@ -1,0 +1,7 @@
+/target/
+.env
+*.pem
+*.key
+*.crt
+traffic.json
+/reports/
