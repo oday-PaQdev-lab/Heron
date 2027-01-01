@@ -118,6 +118,61 @@ Sensitive information may still appear in URL query strings, non-JSON request or
 
 Request and response bodies are currently collected in memory without an explicit size limit. The CA file paths are also hard-coded, and the application does not set restrictive file permissions for the private key itself. These are remaining implementation limitations to consider before using the tool in a more sensitive environment.
 
+## Installation
+
+### Requirements
+
+- [Rust](https://www.rust-lang.org/tools/install) and Cargo
+- A Gemini API key
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/oday-PaQdev-lab/Heron.git
+cd Heron
+```
+
+### Configure the API Key
+
+Set your Gemini API key as an environment variable:
+
+```bash
+export GEMINI_API_KEY="YOUR_API_KEY"
+```
+
+```bin
+cd bin
+Heron  www.example.com language
+```
+
+### Build
+
+Compile the project:
+
+```bash
+cargo build --release
+```
+
+## Usage
+
+Run Heron:
+
+```bash
+cargo run --release
+```
+
+Follow the prompts to enter the target domain and report language.
+
+Once running, configure your browser or HTTP client to use the proxy:
+
+```text
+127.0.0.1:8080
+```
+
+Heron will capture matching HTTP traffic, analyze the transactions using Gemini, and generate Markdown reports in the `reports/` directory.
+
+
+
 ## Contributions
 
 Suggestions, bug reports, refactoring, documentation improvements, and other contributions are welcome. Please review the current implementation and test changes carefully before relying on it in a security assessment.
