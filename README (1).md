@@ -127,49 +127,49 @@ Request and response bodies are currently collected in memory without an explici
 
 ### Clone the Repository
 
+## Installation & Usage
+
+### 1. Clone the Repository
 ```bash
-git clone https://github.com/oday-PaQdev-lab/Heron.git
+git clone https://github.com
 cd Heron
 ```
 
-### Configure the API Key
-
-Set your Gemini API key as an environment variable:
-
+### 2. Configure the API Key
+Set your valid Gemini API key as an environment variable before running the tool:
 ```bash
 export GEMINI_API_KEY="YOUR_API_KEY"
 ```
 
-```bin
-cd bin
-Heron  www.example.com language
+### 3. Run Heron
+
+#### Option A: Using the Pre-compiled Binary (Quick Start)
+You do not need Rust installed to run the pre-compiled binary located in the `bin/` directory:
+```bash
+chmod +x bin/Heron
+./bin/Heron <target-host> [language]
 ```
 
-### Build
+**Examples:**
+```bash
+# Run with default language (English)
+./bin/Heron example.com
 
-Compile the project:
+# Run with Arabic reports
+./bin/Heron example.com Arabic
+```
 
+#### Option B: Building from Source (Optional)
+If you want to modify the source code or change the AI model, ensure you have **Rust & Cargo** installed, then build and run:
 ```bash
 cargo build --release
+./target/release/Heron <target-host> [language]
 ```
 
-## Usage
-
-Run Heron:
-
-```bash
-cargo run --release
-```
-
-Follow the prompts to enter the target domain and report language.
-
-Once running, configure your browser or HTTP client to use the proxy:
-
-```text
-127.0.0.1:8080
-```
-
-Heron will capture matching HTTP traffic, analyze the transactions using Gemini, and generate Markdown reports in the `reports/` directory.
+### 4. Browser / Client Setup
+1. Configure your browser or HTTP client to route traffic through the local proxy: **`127.0.0.1:8080`**.
+2. Trust the proxy's local CA certificate in your browser/client to inspect HTTPS traffic.
+3. Captured transactions are logged to `traffic.json`, and AI-generated Markdown reports are saved automatically inside the `reports/` directory.
 
 
 
