@@ -122,7 +122,7 @@ Request and response bodies are currently collected in memory without an explici
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com
+git clone https://github.com/oday-PaQdev-lab/Heron.git
 cd Heron
 ```
 
