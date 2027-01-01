@@ -1,4 +1,4 @@
-# Heron — Traffic Analyzer & Proxy
+# Heron — Traffic Analyzer & Proxy 0.1.0
 
 Heron is a simple tool that intercepts HTTP traffic, analyzes it through a Gemini model, and organizes the results into readable Markdown reports. The model can be changed in the source code inside `heron.rs`.
 
