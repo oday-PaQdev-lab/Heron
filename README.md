@@ -118,15 +118,6 @@ Sensitive information may still appear in URL query strings, non-JSON request or
 
 Request and response bodies are currently collected in memory without an explicit size limit. The CA file paths are also hard-coded, and the application does not set restrictive file permissions for the private key itself. These are remaining implementation limitations to consider before using the tool in a more sensitive environment.
 
-## Installation
-
-### Requirements
-
-- [Rust](https://www.rust-lang.org/tools/install) and Cargo
-- A Gemini API key
-
-### Clone the Repository
-
 ## Installation & Usage
 
 ### 1. Clone the Repository
